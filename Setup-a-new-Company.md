@@ -11,7 +11,17 @@ Please follow these steps to setup a new company.
 1. Tips: The above step created accounting periods for the next 10 years
 1. Open Accounting Setup -> 4. Chart of Accounts
 1. Click "Import Ledgers From" and choose Microcomms
-<img width="450" alt="import-accounts" src="https://github.com/microcomms-ca/ERP/assets/122767298/866f13ec-ca9d-43af-b659-94f08cfa982e">
+1. > <img width="450" alt="Importing accounts" src="https://github.com/microcomms-ca/ERP/assets/122767298/866f13ec-ca9d-43af-b659-94f08cfa982e">
+
+1. Open Accounting Setup -> 4. Chart of Accounts
+1. Click on "Opening Balances" button and set opening balances for the financial year start
+    - Alternatively you can create vouchers to set the opening balances
+1. Setup Default Currencies to use in the system via (Accounting Setup -> Currencies)
+1. Setup Tax Configuration
+    - Go to Accounting Setup - Tax Config
+    - Click "New Tax Config"
+    - 
+<img width="450" alt="Creating Tax Config" src="https://github.com/microcomms-ca/ERP/assets/122767298/b1724c79-f0ca-475e-89cb-df744607891d">
 
 
 
